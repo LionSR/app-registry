@@ -1,0 +1,41 @@
+{
+  "id": "APP-261216-0000",
+  "repo_url": "https://github.com/mrozali/chaotic-kummer",
+  "versions": [
+    {
+      "v": 1,
+      "tag": "v1.0.1",
+      "commit": "b7b8e71bd68b4a5b61e755add69b4f9793321b05",
+      "app_publication_id": "app-v1:sha256:d3b77460e1704a4da0cb8c2988db603b5adc37d08f1c35ef27cc35a42f4efa72",
+      "release_url": "https://github.com/mrozali/chaotic-kummer/releases/tag/v1.0.1",
+      "listed_at": "2026-12-16",
+      "title": "Onset of quantum chaos in a family of two-dimensional conformal field theories",
+      "authors": [
+        {
+          "name": "Felix M. Haehl",
+          "affiliation": "University of Southampton",
+          "github": "felixhaehl"
+        },
+        {
+          "name": "Moshe Rozali",
+          "affiliation": "University of British Columbia",
+          "github": "mrozali"
+        }
+      ],
+      "domain": "hep-th",
+      "arxiv_id": "2611.26694",
+      "tags": [
+        "quantum chaos",
+        "random matrix theory",
+        "2d CFT",
+        "K3 sigma model",
+        "Kummer orbifold",
+        "exactly marginal deformations",
+        "D1-D5 system",
+        "anomalous dimensions",
+        "level statistics"
+      ],
+      "paper_summary": "The Letter exhibits random matrix statistics in the scaling dimensions of non-BPS primary operators in a family of explicit two-dimensional conformal field theories: the K3 sigma model with $\\mathcal N=(4,4)$ supersymmetry near the Kummer orbifold point $\\mathbb T^4/\\mathbb Z_2$. At the free-fermion radius, the spin-zero spectrum of the $\\mathbb Z_2^4$-invariant sector is exactly degenerate at integer energies. The exactly marginal blow-up deformations that preserve this symmetry form a four-dimensional space, whose directions are unit quaternions. Along each direction the first-order splitting of a degenerate level, that is, the leading anomalous dimensions as the coupling goes to zero, is given by a finite matrix built from free-field twist amplitudes.\n\nAlong a generic direction, in sectors where all exact symmetries are resolved, including a hidden $\\mathbb Z_2$ at the even levels, the non-zero first-order shifts follow the Gaussian orthogonal ensemble (GOE), as several spectral diagnostics show up to level $E=8$. No ensemble average is involved: the leading anomalous dimensions of a single theory repel each other, consistent with the predictions of random matrix theory. The well-known singlet deformation has enhanced symmetry and behaves differently. Even with all its known symmetries resolved, its first-order spectrum has exact degeneracies, its gap ratio approaches the GOE value only slowly with the energy, and its unfolded spectrum lacks the long-range rigidity of the GOE."
+    }
+  ]
+}
