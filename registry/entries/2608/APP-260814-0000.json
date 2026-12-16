@@ -25,6 +25,7 @@
         }
       ],
       "domain": "mechanistic-interpretability",
+      "arxiv_id": "2608.10537",
       "tags": [
         "sparse-autoencoders",
         "feature-abstractness",
