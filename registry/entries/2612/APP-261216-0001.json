@@ -1,0 +1,39 @@
+{
+  "id": "APP-261216-0001",
+  "repo_url": "https://github.com/nadavcarmeltechnion/classical_reach_pilot_HDQI",
+  "versions": [
+    {
+      "v": 1,
+      "tag": "v1.0.0",
+      "commit": "9a2f80b5736ac1da6a0b88b9a1d6080a1af1010f",
+      "app_publication_id": "app-v1:sha256:3429cff943da056816f1b0bccec9663ffd8ec7289eb70881c0b14fe12943227a",
+      "release_url": "https://github.com/nadavcarmeltechnion/classical_reach_pilot_HDQI/releases/tag/v1.0.0",
+      "listed_at": "2026-12-16",
+      "title": "The Computational Reach of Classical Analogues of Hamiltonian Decoded Quantum Interferometry",
+      "authors": [
+        {
+          "name": "Nadav Carmel",
+          "affiliation": "Department of Physics, Technion - Israel Institute of Technology, Haifa, Israel",
+          "github": "nadavcarmeltechnion"
+        },
+        {
+          "name": "Netanel H. Lindner",
+          "affiliation": "Department of Physics, Technion - Israel Institute of Technology, Haifa, Israel"
+        }
+      ],
+      "domain": "quantum-computation",
+      "arxiv_id": "2612.04667",
+      "tags": [
+        "hamiltonian decoded quantum interferometry",
+        "HDQI",
+        "pilot state",
+        "classical simulation",
+        "matrix product states",
+        "code distance",
+        "thermal states",
+        "bit-string sampling"
+      ],
+      "paper_summary": "Hamiltonian decoded quantum interferometry (HDQI) prepares a purification of the state $\\rho_{\\mathcal P_\\ell}=\\mathcal P_\\ell(H)^\\dagger\\mathcal P_\\ell(H)/\\mathrm{Tr}\\,\\mathcal P_\\ell(H)^\\dagger\\mathcal P_\\ell(H)$ for an $m$-term Pauli Hamiltonian $H$ and a degree-$\\ell$ polynomial $\\mathcal P_\\ell$, provided the code distance $d$ (the least number of terms of $H$ whose product is proportional to the identity) exceeds $2\\ell$ and its $m$-qubit pilot state can be prepared. The paper shows that on the pilot register $H$ acts as an $m$-term Pauli operator $\\hat H$, $HV=V\\hat H$, and that the pilot state is $\\mathcal P_\\ell(\\hat H)$ applied to the all-zero state, so expectation values and overlaps in HDQI's output reduce to inner products on $m$ qubits.\n\nWhen the pilot state has a classical description, for example a matrix product state, these inner products give classical algorithms whose conditions on $d$ the paper compares with HDQI's (Table I, Fig. 1). The paper also defines a class of Hamiltonians, by a condition on their anticommutation graph, whose pilot state has bond dimension $\\ell+1$. It concludes that HDQI goes beyond its classical computation only for pilot states without a classical description, for $2\\ell<d\\le4\\ell$ with an ordinary decoder (a list decoder relaxes this, Appendix B), and for eigenstates, long-time correlators at finite $d$, and bit-string sampling when many products of Hamiltonian terms are diagonal. An appendix constructs a local family $F(A)$, hidden in a Clifford frame, on which the paper's sampler draws Gibbs bit strings at polynomial cost while the sign of world-line quantum Monte Carlo decays exponentially in $n$. Two further appendices treat a list decoder for $d\\le4\\ell$ (B) and the pilot-state overlap of an unequal thermal split (C)."
+    }
+  ]
+}
